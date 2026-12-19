@@ -1,0 +1,10 @@
+{
+  "context": "A",
+  "model": "Demo model",
+  "temperature": 0.2,
+  "prompt": "Write a Python function that adds two numbers.",
+  "response": "def add(a, b):\n    return a + b",
+  "passed": 5,
+  "total": 6,
+  "seconds": 12.5
+}
